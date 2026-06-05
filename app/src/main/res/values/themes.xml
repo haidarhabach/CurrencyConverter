@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CurrencyConverter" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+<!--    light mode -->
+    <style name="Theme.CurrencyConverter" parent="Base.Theme.CurrencyConverter">
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+
+<!--    <style name="Theme.CurrencyConverterD" parent="Base.Theme.CurrencyConverter" />-->
+
+</resources>

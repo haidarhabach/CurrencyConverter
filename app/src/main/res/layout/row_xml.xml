@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="70dp"
+    android:paddingHorizontal="20dp"
+    android:layout_marginHorizontal="17dp"
+    android:layout_marginVertical="10dp"
+    >
+    <TextView
+        android:layout_marginLeft="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name"
+        android:id="@+id/Name_Row"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnBackground"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/Masseg_Row"
+         />
+
+    <TextView
+        android:layout_marginLeft="30dp"
+        android:id="@+id/Masseg_Row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Masseg Here"
+        android:textColor="?attr/colorOnBackground"
+        app:layout_constraintBottom_toTopOf="@id/Date_Row"
+        app:layout_constraintTop_toBottomOf="@+id/Name_Row"
+         />
+
+    <TextView
+        android:id="@+id/Date_Row"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:textColor="?attr/colorOnBackground"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Masseg_Row"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:ignore="MissingConstraints"
+/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

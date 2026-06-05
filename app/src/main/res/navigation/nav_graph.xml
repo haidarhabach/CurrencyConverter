@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/CurrencyFrag"
+    >
+<fragment
+
+    android:id="@+id/CurrencyFrag"
+    android:name="com.example.currencyconverter.UI.CurrencyConverterFragment"
+    tools:layout="@layout/fragment_currency_converter"
+    android:label="Currency_Test"
+    />
+    <fragment
+        android:id="@+id/ChatFrag"
+        android:label="Chat_Test"
+        tools:layout="@layout/fragment_chat"
+        android:name="com.example.currencyconverter.UI.ChatFragment"
+        />
+    <fragment
+        android:id="@+id/SettingFrag"
+        tools:layout="@layout/fragment_settings"
+        android:name="com.example.currencyconverter.UI.SettingsFragment"
+        android:label="Setting_Test"
+        />
+</navigation>
